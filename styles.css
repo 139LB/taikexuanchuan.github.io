@@ -1,0 +1,1137 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft YaHei", "SimHei", serif;
+}
+
+/* 古风背景 */
+body {
+    background: url("https://picsum.photos/id/1076/1920/1080") no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    position: relative;
+}
+
+/* 遮罩层 - 增加古风氛围感 */
+.overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 导航栏 */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 1rem 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #8B4513;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #8B4513;
+}
+
+.nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* 英雄区 */
+.hero {
+    height: 100vh;
+    background-image: url('https://picui.ogmua.cn/s1/2026/03/26/69c5313f842c8.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    margin-bottom: 1rem;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    animation: fadeInUp 1s ease-in-out 0.2s both;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #8B4513;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s;
+    animation: fadeInUp 1s ease-in-out 0.4s both;
+}
+
+.btn:hover {
+    background: #5a2d0c;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(139, 69, 19, 0.3);
+}
+
+/* 学校简介 */
+.about {
+    padding: 6rem 0;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.about h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #8B4513;
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.about-image img:hover {
+    transform: scale(1.05);
+}
+
+/* 卡片容器 - 采用古风布局 */
+.cards-container {
+    padding: 6rem 0;
+    background-color: rgba(249, 249, 249, 0.9);
+}
+
+.cards-container h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #8B4513;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* 古风卡片样式 */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 36px rgba(0,0,0,0.15);
+}
+
+/* 卡片标题 */
+.card h3 {
+    color: #8B4513; /* 深褐色 */
+    border-bottom: 2px solid #D2B48C; /* 浅棕色边框 */
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* 卡片内容 */
+.card p {
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* 校园生活 */
+.campus {
+    padding: 6rem 0;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.campus h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #8B4513;
+}
+
+.campus-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.campus-card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.campus-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.campus-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.campus-card h3 {
+    font-size: 1.3rem;
+    margin: 1.5rem;
+    color: #8B4513;
+}
+
+.campus-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+    margin: 0 1.5rem 1.5rem;
+}
+
+/* 联系方式 */
+.contact {
+    padding: 6rem 0;
+    background-color: rgba(249, 249, 249, 0.9);
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #8B4513;
+}
+
+.contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.contact-info p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.contact-info a {
+    color: #8B4513;
+    text-decoration: none;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.contact-form h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #8B4513;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.contact-form button {
+    background-color: #8B4513;
+    color: #fff;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #5a2d0c;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+}
+
+/* 书院详细页面 */
+.college-detail-content {
+    padding: 2rem 0;
+}
+
+.college-icon-large {
+    font-size: 4rem;
+    margin-bottom: 2rem;
+    display: inline-block;
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+}
+
+.college-detail-content h3 {
+    color: #8B4513;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.college-detail-content ul {
+    list-style: none;
+    margin: 1rem 0;
+    padding-left: 0;
+}
+
+.college-detail-content ul li {
+    background: rgba(139, 69, 19, 0.06);
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    margin-bottom: 0.8rem;
+    color: #8B4513;
+    border-left: 4px solid #8B4513;
+}
+
+/* 书院卡片按钮 */
+.college-btn {
+    margin-top: 1.5rem;
+    display: inline-block;
+    background: linear-gradient(135deg, #8B4513, #A0522D);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.college-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(139, 69, 19, 0.3);
+}
+
+/* 底部信息栏 */
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: white;
+    background: rgba(0,0,0,0.5);
+    border-top: 2px solid #D2B48C;
+}
+
+/* 动画 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background-color: rgba(255, 255, 255, 0.95);
+        flex-direction: column;
+        align-items: center;
+        padding: 2rem;
+        box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+        transform: translateY(-100%);
+        opacity: 0;
+        transition: all 0.3s;
+        pointer-events: none;
+    }
+
+    .nav-links.active {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: all;
+    }
+
+    .nav-links li {
+        margin: 1rem 0;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+
+    .about-content,
+    .contact-content {
+        flex-direction: column;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .about h2,
+    .cards-container h2,
+    .campus h2,
+    .contact h2 {
+        font-size: 2rem;
+    }
+
+    .card,
+    .campus-card {
+        padding: 1.5rem;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 1.5rem;
+    }
+}
+
+/* 子页面样式 */
+.content-page {
+    padding: 6rem 0;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    color: #8B4513;
+}
+
+.intro-section {
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: #8B4513;
+    margin-bottom: 1.5rem;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #8B4513;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+/* 专业设置页面 */
+.major-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.major-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.major-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.major-card h3 {
+    color: #8B4513;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.major-card p {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.major-card ul {
+    list-style: none;
+}
+
+.major-card ul li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.major-card ul li::before {
+    content: "•";
+    color: #8B4513;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* 师资团队页面 */
+.teacher-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.teacher-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.teacher-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.teacher-card h3 {
+    color: #8B4513;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.teacher-card p {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.stats {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-item .number {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #8B4513;
+}
+
+.stat-item .label {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* 完满活动页面 */
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.activity-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.activity-card h3 {
+    color: #8B4513;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.activity-card p {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.activity-card ul {
+    list-style: none;
+}
+
+.activity-card ul li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.activity-card ul li::before {
+    content: "•";
+    color: #8B4513;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* 双院体系页面 */
+.college-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 1rem 0;
+    justify-items: center;
+}
+
+.college-card {
+    background: linear-gradient(135deg, #ffffff 0%, #fafafa 100%);
+    padding: 2rem 1.8rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(139, 69, 19, 0.08);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(139, 69, 19, 0.1);
+    width: 100%;
+    max-width: 380px;
+}
+
+/* 新言书院和明心书院特殊样式 */
+.college-card:nth-child(9),
+.college-card:nth-child(10) {
+    max-width: 100%;
+    grid-column: span 1;
+}
+
+@media (min-width: 1200px) {
+    .college-card:nth-child(9),
+    .college-card:nth-child(10) {
+        grid-column: span 2;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+    .college-card:nth-child(9),
+    .college-card:nth-child(10) {
+        grid-column: span 1;
+        max-width: 100%;
+    }
+}
+
+.college-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #8B4513, #D2691E, #CD853F, #B8860B);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.college-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(139, 69, 19, 0.15);
+}
+
+.college-card:hover::before {
+    opacity: 1;
+}
+
+.college-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1.2rem;
+    display: inline-block;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.08));
+    transition: transform 0.3s ease;
+}
+
+.college-card:hover .college-icon {
+    transform: scale(1.1);
+}
+
+.college-card h3 {
+    color: #8B4513;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    position: relative;
+    display: inline-block;
+}
+
+.college-card h3::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 30px;
+    height: 2px;
+    background: linear-gradient(90deg, #8B4513, transparent);
+    border-radius: 2px;
+}
+
+.college-card p {
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+    color: #666;
+    font-size: 1rem;
+}
+
+.college-card ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.college-card ul li {
+    background: rgba(139, 69, 19, 0.06);
+    padding: 0.5rem 1rem;
+    border-radius: 16px;
+    font-size: 0.85rem;
+    color: #8B4513;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(139, 69, 19, 0.08);
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+}
+
+.college-card ul li:hover {
+    background: rgba(139, 69, 19, 0.12);
+    transform: translateY(-1px);
+}
+
+/* 为不同书院添加独特的颜色主题 */
+.college-card[data-color="#8B4513"] {
+    border-color: rgba(139, 69, 19, 0.15);
+}
+
+.college-card[data-color="#8B4513"]:hover {
+    border-color: rgba(139, 69, 19, 0.3);
+}
+
+.college-card[data-color="#8B4513"] h3 {
+    color: #8B4513;
+}
+
+.college-card[data-color="#8B4513"] h3::after {
+    background: linear-gradient(90deg, #8B4513, transparent);
+}
+
+.college-card[data-color="#8B4513"] ul li {
+    background: rgba(139, 69, 19, 0.06);
+    color: #8B4513;
+    border-color: rgba(139, 69, 19, 0.08);
+}
+
+.college-card[data-color="#D2691E"] {
+    border-color: rgba(210, 105, 30, 0.15);
+}
+
+.college-card[data-color="#D2691E"]:hover {
+    border-color: rgba(210, 105, 30, 0.3);
+}
+
+.college-card[data-color="#D2691E"] h3 {
+    color: #D2691E;
+}
+
+.college-card[data-color="#D2691E"] h3::after {
+    background: linear-gradient(90deg, #D2691E, transparent);
+}
+
+.college-card[data-color="#D2691E"] ul li {
+    background: rgba(210, 105, 30, 0.06);
+    color: #D2691E;
+    border-color: rgba(210, 105, 30, 0.08);
+}
+
+.college-card[data-color="#CD853F"] {
+    border-color: rgba(205, 133, 63, 0.15);
+}
+
+.college-card[data-color="#CD853F"]:hover {
+    border-color: rgba(205, 133, 63, 0.3);
+}
+
+.college-card[data-color="#CD853F"] h3 {
+    color: #CD853F;
+}
+
+.college-card[data-color="#CD853F"] h3::after {
+    background: linear-gradient(90deg, #CD853F, transparent);
+}
+
+.college-card[data-color="#CD853F"] ul li {
+    background: rgba(205, 133, 63, 0.06);
+    color: #CD853F;
+    border-color: rgba(205, 133, 63, 0.08);
+}
+
+.college-card[data-color="#B8860B"] {
+    border-color: rgba(184, 134, 11, 0.15);
+}
+
+.college-card[data-color="#B8860B"]:hover {
+    border-color: rgba(184, 134, 11, 0.3);
+}
+
+.college-card[data-color="#B8860B"] h3 {
+    color: #B8860B;
+}
+
+.college-card[data-color="#B8860B"] h3::after {
+    background: linear-gradient(90deg, #B8860B, transparent);
+}
+
+.college-card[data-color="#B8860B"] ul li {
+    background: rgba(184, 134, 11, 0.06);
+    color: #B8860B;
+    border-color: rgba(184, 134, 11, 0.08);
+}
+
+.college-card[data-color="#A0522D"] {
+    border-color: rgba(160, 82, 45, 0.15);
+}
+
+.college-card[data-color="#A0522D"]:hover {
+    border-color: rgba(160, 82, 45, 0.3);
+}
+
+.college-card[data-color="#A0522D"] h3 {
+    color: #A0522D;
+}
+
+.college-card[data-color="#A0522D"] h3::after {
+    background: linear-gradient(90deg, #A0522D, transparent);
+}
+
+.college-card[data-color="#A0522D"] ul li {
+    background: rgba(160, 82, 45, 0.06);
+    color: #A0522D;
+    border-color: rgba(160, 82, 45, 0.08);
+}
+
+/* 添加一些创意的装饰元素 */
+.college-card::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    right: -15px;
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle, rgba(139, 69, 19, 0.04) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* 响应式优化 */
+@media (min-width: 1200px) {
+    .college-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+    .college-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .college-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .college-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 发展前景页面 */
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    margin: 3rem 0;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.stat-box {
+    text-align: center;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 200px;
+}
+
+.stat-box .number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #8B4513;
+    margin-bottom: 0.5rem;
+}
+
+.stat-box .label {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.development-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.development-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.development-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.development-card h3 {
+    color: #8B4513;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.development-card p {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.development-card ul {
+    list-style: none;
+}
+
+.development-card ul li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.development-card ul li::before {
+    content: "•";
+    color: #8B4513;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* 特色定位页面 */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.feature-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.feature-card h3 {
+    color: #8B4513;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.feature-card p {
+    line-height: 1.6;
+    color: #555;
+}
+
+/* 标签切换样式 */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+    animation: fadeInUp 0.5s ease-in-out;
+}
